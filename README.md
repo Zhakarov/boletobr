@@ -1,7 +1,7 @@
 # boletobr
 
 [![npm version](https://img.shields.io/npm/v/boletobr.svg)](https://www.npmjs.com/package/boletobr)
-[![CI](https://github.com/your-username/boletobr/actions/workflows/ci.yml/badge.svg)](https://github.com/your-username/boletobr/actions/workflows/ci.yml)
+[![CI](https://github.com/Zhakarov/boletobr/actions/workflows/ci.yml/badge.svg)](https://github.com/Zhakarov/boletobr/actions/workflows/ci.yml)
 [![license](https://img.shields.io/npm/l/boletobr.svg)](./LICENSE)
 [![types](https://img.shields.io/npm/types/boletobr.svg)](./dist/index.d.ts)
 

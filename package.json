@@ -17,13 +17,13 @@
   ],
   "license": "MIT",
   "author": "boletobr contributors",
-  "homepage": "https://github.com/your-username/boletobr#readme",
+  "homepage": "https://github.com/Zhakarov/boletobr#readme",
   "repository": {
     "type": "git",
-    "url": "git+https://github.com/your-username/boletobr.git"
+    "url": "git+https://github.com/Zhakarov/boletobr.git"
   },
   "bugs": {
-    "url": "https://github.com/your-username/boletobr/issues"
+    "url": "https://github.com/Zhakarov/boletobr/issues"
   },
   "type": "module",
   "main": "./dist/index.cjs",
