@@ -1,0 +1,59 @@
+{
+  "name": "boletobr",
+  "version": "0.1.0",
+  "description": "Parse, validate and convert Brazilian bank slips (boleto bancário) and utility bills (arrecadação). Zero dependencies, fully typed.",
+  "keywords": [
+    "boleto",
+    "boleto-bancario",
+    "brasil",
+    "brazil",
+    "linha-digitavel",
+    "codigo-de-barras",
+    "barcode",
+    "febraban",
+    "arrecadacao",
+    "fintech",
+    "validation"
+  ],
+  "license": "MIT",
+  "author": "boletobr contributors",
+  "homepage": "https://github.com/your-username/boletobr#readme",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/your-username/boletobr.git"
+  },
+  "bugs": {
+    "url": "https://github.com/your-username/boletobr/issues"
+  },
+  "type": "module",
+  "main": "./dist/index.cjs",
+  "module": "./dist/index.js",
+  "types": "./dist/index.d.ts",
+  "exports": {
+    ".": {
+      "types": "./dist/index.d.ts",
+      "import": "./dist/index.js",
+      "require": "./dist/index.cjs"
+    }
+  },
+  "files": [
+    "dist"
+  ],
+  "sideEffects": false,
+  "scripts": {
+    "build": "tsup",
+    "test": "vitest run",
+    "test:watch": "vitest",
+    "typecheck": "tsc --noEmit",
+    "prepublishOnly": "npm run build"
+  },
+  "engines": {
+    "node": ">=18"
+  },
+  "devDependencies": {
+    "@types/node": "^25.9.1",
+    "tsup": "^8.5.1",
+    "typescript": "^6.0.3",
+    "vitest": "^4.1.8"
+  }
+}
